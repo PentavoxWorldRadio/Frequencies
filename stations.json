@@ -7,7 +7,7 @@
   { "freq": 93.50,  "name": "Capital FM",     "url": "http://ice-sov.musicradio.com/CapitalTeesside" },
   { "freq": 95.40,  "name": "Britcom 1",      "url": "http://cast2.asurahosting.com/proxy/britcom1/;" },
   { "freq": 96.20,  "name": "talkSPORT",      "url": "https://radio.talksport.com/stream" },
-  { "freq": 97.30,  "name": "LBC",            "url": "http://media-ice.musicradio.com/LBCUKMP3Low" },
+  { "freq": 97.30,  "name": "LBC London",            "url": "http://media-ice.musicradio.com/LBCUKMP3Low" },
   { "freq": 98.60,  "name": "Britcom 2",      "url": "http://65.21.202.84:8022/stream" },
   { "freq": 99.80,  "name": "Britcom 3",      "url": "http://65.21.202.84:8200/stream" },
   { "freq": 101.00, "name": "Britcom 4",      "url": "http://65.21.202.84:8618/stream" },
@@ -17,6 +17,6 @@
   { "freq": 105.80, "name": "GB News",        "url": "http://listen-gbnews.sharp-stream.com/gbnews.mp3" },
   { "freq": 106.90, "name": "Classic FM",     "url": "http://media-ice.musicradio.com/ClassicFM" },
   { "freq": 107.80, "name": "Smooth Chill",   "url": "http://media-ice.musicradio.com/SmoothChill" },
-  { "freq": 101.70, "name": "1940s Radio LP",   "url": "http://65.21.202.84:8693/stream" },
+  { "freq": 101.70, "name": "1940s Radio, The Light Program",   "url": "http://65.21.202.84:8693/stream" },
  { "freq": 99.30,  "name": "Radio Malvern",    "url": "http://65.21.202.84:8403/stream" }
 ]
