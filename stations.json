@@ -17,5 +17,5 @@
   { "freq": 105.80, "name": "GB News",        "url": "http://listen-gbnews.sharp-stream.com/gbnews.mp3" },
   { "freq": 106.90, "name": "Classic FM",     "url": "http://media-ice.musicradio.com/ClassicFM" },
   { "freq": 107.80, "name": "Smooth Chill",   "url": "http://media-ice.musicradio.com/SmoothChill" },
-  { "freq": 108.00, "name": "The Light Program",   "url": "http://65.21.202.84:8693/stream" }
+  { "freq": 94.20, "name": "The Light Program",   "url": "http://65.21.202.84:8693/stream" }
 ]
