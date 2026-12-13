@@ -18,6 +18,9 @@
   { "freq": 104.6, "name": "Rokit 3", "url": "http://streaming06.liveboxstream.uk:8150/stream" },
   { "freq": 105.8, "name": "GB News", "url": "http://listen-gbnews.sharp-stream.com/gbnews.mp3" },
   { "freq": 106.9, "name": "Classic FM", "url": "http://media-ice.musicradio.com/ClassicFM" },
-  { "freq": 107.8, "name": "Smooth Chill", "url": "http://media-ice.musicradio.com/SmoothChill" }
+  { "freq": 107.8, "name": "Smooth Chill", "url": "http://media-ice.musicradio.com/SmoothChill" },
+   { "freq": 94.2, "name": "Smooth Xmas", "url": " http://media-ice.musicradio.com/SmoothXmas.m3u" }
+  http://media-ice.musicradio.com/SmoothXmas.m3u
+  
   
 ]
