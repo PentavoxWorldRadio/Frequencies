@@ -5,6 +5,7 @@
   { "freq": 91.3, "name": "Sky News", "url": "http://video.news.sky.com/snr/news/snrnews.mp3" },
   { "freq": 92.9, "name": "BBC Radio 4", "url": "http://stream.live.vc.bbcmedia.co.uk/bbc_world_service" },
   { "freq": 93.5, "name": "Capital FM", "url": "http://ice-sov.musicradio.com/CapitalTeesside" },
+  { "freq": 94.2, "name": "Smooth Xmas", "url": "http://media-ice.musicradio.com/SmoothXmas.m3u" },
   { "freq": 95.4, "name": "Britcom 1", "url": "http://cast2.asurahosting.com/proxy/britcom1/;" },
   { "freq": 96.2, "name": "talkSPORT", "url": "http://www.radiofeeds.net/playlists/talksportb.pls?mp=stream-mp3" },
   { "freq": 97.3, "name": "LBC London", "url": "http://media-ice.musicradio.com/LBCUKMP3Low" },
@@ -19,8 +20,10 @@
   { "freq": 105.8, "name": "GB News", "url": "http://listen-gbnews.sharp-stream.com/gbnews.mp3" },
   { "freq": 106.9, "name": "Classic FM", "url": "http://media-ice.musicradio.com/ClassicFM" },
   { "freq": 107.8, "name": "Smooth Chill", "url": "http://media-ice.musicradio.com/SmoothChill" },
-   { "freq": 94.2, "name": "Smooth Xmas", "url": " http://media-ice.musicradio.com/SmoothXmas.m3u" }
-  
-  
-  
+  { "freq": 558, "name": "Gold Radio", "url": "http://media-ice.musicradio.com/GoldMP3.m3u" },
+  { "freq": 693, "name": "BBC Radio 5 Live", "url": "https://lstn.lv/bbc_radio_five_live.m3u8" },
+  { "freq": 972, "name": "LBC Radio", "url": "http://media-ice.musicradio.com/LBC973MP3Low" },
+  { "freq": 1152, "name": "LBC London News", "url": "http://media-ice.musicradio.com/LBC1152" },
+  { "freq": 1215, "name": "Absolute Radio", "url": "https://icecast.thisisdax.com/AbsoluteRadioMP3" },
+  { "freq": 1548, "name": "Capital XTRA", "url": "http://media-ice.musicradio.com/CapitalXTRANationalMP3.m3u" }
 ]
