@@ -6,7 +6,7 @@
   { "freq": 92.9, "name": "BBC Radio 4", "url": "http://stream.live.vc.bbcmedia.co.uk/bbc_world_service" },
   { "freq": 93.5, "name": "Capital FM", "url": "http://ice-sov.musicradio.com/CapitalTeesside" },
   { "freq": 95.4, "name": "Britcom 1", "url": "http://cast2.asurahosting.com/proxy/britcom1/;" },
-  { "freq": 96.2, "name": "talkSPORT", "url": "http://www.radiofeeds.net/playlists/talksportb.pls?mp=stream-mobile" },
+  { "freq": 96.2, "name": "talkSPORT", "url": "http://www.radiofeeds.net/playlists/talksportb.pls?mp=stream-mp3" },
   { "freq": 97.3, "name": "LBC London", "url": "http://media-ice.musicradio.com/LBCUKMP3Low" },
   { "freq": 98.6, "name": "Britcom 2", "url": "http://65.21.202.84:8022/stream" },
   { "freq": 99.3, "name": "Radio Malvern", "url": "http://65.21.202.84:8403/stream" },
